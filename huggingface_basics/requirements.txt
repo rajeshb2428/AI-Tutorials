@@ -1,0 +1,17 @@
+# Core
+torch>=2.0.0
+transformers>=4.35.0
+
+# Embeddings & Vector DB
+sentence-transformers>=2.2.2
+chromadb>=0.4.0
+
+# LangChain and Extensions
+langchain>=0.1.0
+langchain-huggingface>=0.0.11
+langchain-community>=0.0.11
+langchain-text-splitters>=0.0.6
+
+# Optional but recommended
+faiss-cpu>=1.7.4
+accelerate>=0.22.0

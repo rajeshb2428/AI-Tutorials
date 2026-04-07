@@ -1,0 +1,10 @@
+RAG stands for Retrieval-Augmented Generation.
+It improves LLM answers by retrieving relevant documents.
+
+LangChain is a framework for building LLM applications.
+It supports RAG, agents, and memory.
+
+Embeddings convert text into vectors.
+Vector databases store embeddings for similarity search.
+
+Chroma is an open-source vector database.
